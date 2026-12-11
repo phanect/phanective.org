@@ -1,10 +1,12 @@
 [tools]
 node = "26"
 pnpm = "12"
+gh = "latest"
 
 [hooks]
 postinstall = [
   "pnpm install --frozen-lockfile",
+  "gh extension install --force github/gh-actions-lock"
 ]
 
 [env]
