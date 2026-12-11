@@ -1,7 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "phanective-org",
-  "compatibility_date": "2025-08-07",
+  "compatibility_date": "2026-12-10",
   "placement": {
     "mode": "smart"
   },
