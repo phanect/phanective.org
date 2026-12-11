@@ -19,7 +19,7 @@
     "build": "vite build",
     "lint": "tsc --noEmit && eslint",
     "clean": "git clean -dX --exclude=\"!.env\" --force",
-    "refresh": "pnpm run clean && rm --force ./pnpm-lock.yaml && pnpm install"
+    "refresh": "pnpm run clean && rm --force ./pnpm-lock.yaml && pnpm install && gh actions-lock --relock"
   },
   "devDependencies": {
     "@phanect/configs": "latest",
