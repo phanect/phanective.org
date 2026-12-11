@@ -16,19 +16,9 @@
     "not_found_handling": "404-page"
   },
 
-  "env": {
-    "production": {
-      "vars": {
-        "NODE_ENV": "production",
-        "SERVER_ENV": "production",
-        "NODE_VERSION": "24"
-      }
-    },
-    "preview": {
-      "vars": {
-        "SERVER_ENV": "preview",
-        "NODE_VERSION": "24"
-      }
+  "previews": {
+    "placement": {
+      "mode": "smart"
     }
   }
 }
