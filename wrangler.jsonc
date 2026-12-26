@@ -5,6 +5,7 @@
   "placement": {
     "mode": "smart"
   },
+  "preview_urls": true,
 
   "routes": [{
     "pattern": "phanective.org",
